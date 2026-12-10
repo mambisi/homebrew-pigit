@@ -2,13 +2,13 @@
 class Pigit < Formula
   desc "Agentic development environment built on Git"
   homepage "https://pigit.dev/"
-  version "0.3.0-eap.5"
+  version "0.3.0-eap.6"
   license :cannot_represent
 
   on_linux do
     on_intel do
-      url "https://pigit.dev/download/v0.3.0-eap.5/pigit-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "702839bfaaaf37bcb8610795bb4a6e8a3da7709824dcfb5ab1ac577b67eb28f9"
+      url "https://pigit.dev/download/v0.3.0-eap.6/pigit-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f8bb03a423c255b2ad72ca63429db04fe7dde5393cd549332eb986bccef2753c"
     end
   end
 
@@ -25,7 +25,7 @@ class Pigit < Formula
 
   def caveats
     <<~EOS
-      PiGit 0.3.0-eap.5 is an early access build. It stops opening on 2027-02-07;
+      PiGit 0.3.0-eap.6 is an early access build. It stops opening on 2027-02-08;
       `brew upgrade pigit` installs the next one.
     EOS
   end
